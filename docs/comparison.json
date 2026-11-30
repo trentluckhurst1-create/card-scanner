@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:40:39.096071+00:00",
+  "generated_at": "2026-11-30T08:46:33.143899+00:00",
   "feed_type": "EXACT_CARD_STORE_COMPARISON_ONLY",
   "pricing_basis": "ACTIVE_ASKS_ONLY_NOT_FAIR_VALUE",
   "governance": {
@@ -19,15 +19,15 @@
     "title_discriminator_guard_reused_for_nfl": true
   },
   "metrics": {
-    "active_cards_scanned": 863,
+    "active_cards_scanned": 3491,
     "exact_comparison_groups": 1149,
-    "exact_comparison_listings": 6274,
-    "previous_exact_groups": 1100,
-    "fresh_exact_groups": 92,
-    "retained_previous_groups_missing_from_fresh": 1057,
+    "exact_comparison_listings": 6271,
+    "previous_exact_groups": 1149,
+    "fresh_exact_groups": 60,
+    "retained_previous_groups_missing_from_fresh": 1089,
     "previous_groups_lost": 0,
     "production_groups_before_nfl_merge": 1149,
-    "production_listings_before_nfl_merge": 6274,
+    "production_listings_before_nfl_merge": 6271,
     "staged_nfl_exact_groups_seen": 0,
     "staged_nfl_groups_added": 0,
     "staged_nfl_listings_added": 0,
@@ -154,7 +154,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -215,7 +215,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -276,7 +276,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -337,7 +337,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -398,7 +398,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -459,7 +459,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -520,7 +520,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -581,7 +581,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -642,7 +642,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -704,67 +704,6 @@
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
       "fx_rate_date": "2026-11-05"
-    },
-    {
-      "source": "cherry",
-      "external_id": "9094459916342",
-      "url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-437",
-      "image_url": "https://cdn.shopify.com/s/files/1/0263/9009/files/200226I_163_bd204778-0645-4bde-ad97-77fb0e2da9ff.jpg?v=1785722597",
-      "title": "2018 Prizm TRAE YOUNG Rookie Base #78 PSA 10 (437)",
-      "sport": "NBA",
-      "asking_price": 49.99,
-      "shipping": 0.0,
-      "currency": "AUD",
-      "landed_aud": 49.99,
-      "identity": {
-        "player": "Trae Young",
-        "year": "2018",
-        "brand": "Prizm",
-        "set_name": "Prizm",
-        "card_number": "78",
-        "parallel": null,
-        "serial_current": null,
-        "serial_total": null,
-        "grader": "PSA",
-        "grade": 10.0,
-        "autograph": false,
-        "memorabilia": false,
-        "rookie": true
-      },
-      "card_family": {
-        "key": "cf_7b898d7e7d8a863289a7",
-        "eligible": true,
-        "match_rule": "STRICT_STRUCTURED_IDENTITY_V2",
-        "match_confidence": 1.0,
-        "match_reasons": [
-          "same player",
-          "same year",
-          "same brand/product",
-          "same card number",
-          "same grading state",
-          "same rookie state"
-        ],
-        "canonical_components": {
-          "sport": "nba",
-          "player": "traeyoung",
-          "year": "2018",
-          "brand": "prizm",
-          "product": "prizm",
-          "card_number": "78",
-          "parallel": "",
-          "serial_total": "",
-          "grader": "psa",
-          "grade": "10",
-          "autograph": "0",
-          "memorabilia": "0",
-          "rookie": "1"
-        }
-      },
-      "history": null,
-      "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
-      "fx_status": "AUD_NATIVE",
-      "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
     },
     {
       "source": "cherry",
@@ -886,7 +825,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -947,7 +886,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -1069,7 +1008,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -1923,10 +1862,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/baseball_077-1_m7h30v.jpg?v=1722901793",
       "title": "Miguel Bleis 2024 Panini Donruss 195 Red RC 220/275",
       "sport": "MLB",
-      "asking_price": 6.16,
+      "asking_price": 6.15,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 6.16,
+      "landed_aud": 6.15,
       "identity": {
         "player": "Miguel Bleis",
         "year": "2024",
@@ -1975,7 +1914,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -1984,10 +1923,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/baseball_076-1_bvpnj8.jpg?v=1722901789",
       "title": "Miguel Bleis 2024 Panini Donruss 195 Red RC 261/275",
       "sport": "MLB",
-      "asking_price": 6.16,
+      "asking_price": 6.15,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 6.16,
+      "landed_aud": 6.15,
       "identity": {
         "player": "Miguel Bleis",
         "year": "2024",
@@ -2036,7 +1975,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -2277,7 +2216,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -2337,7 +2276,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -2457,7 +2396,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -2517,7 +2456,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -2576,7 +2515,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -2635,7 +2574,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -2694,7 +2633,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -2812,7 +2751,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -2872,7 +2811,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -2932,7 +2871,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -2993,7 +2932,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3054,7 +2993,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3115,7 +3054,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3175,7 +3114,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3235,7 +3174,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3295,7 +3234,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3355,7 +3294,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3415,7 +3354,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3475,7 +3414,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3535,7 +3474,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3595,7 +3534,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3655,7 +3594,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3715,7 +3654,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3775,7 +3714,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3835,7 +3774,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3895,7 +3834,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -3955,7 +3894,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4015,7 +3954,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4075,7 +4014,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4135,7 +4074,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4195,7 +4134,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4255,7 +4194,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4315,7 +4254,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4376,7 +4315,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4437,7 +4376,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -4498,7 +4437,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4507,10 +4446,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/brilliance_0006_xzaino.jpg?v=1715839619",
       "title": "Charlie Cameron 2024 Select Brilliance SS4 Superstars Gold Low 03/25",
       "sport": "AFL",
-      "asking_price": 277.45,
+      "asking_price": 276.59,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 277.45,
+      "landed_aud": 276.59,
       "identity": {
         "player": "Charlie Cameron",
         "year": "2024",
@@ -4558,7 +4497,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4567,10 +4506,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/afl_029-1_ertkls.jpg?v=1726731429",
       "title": "Bailey Smith 2024 Select Supremacy 160 Blue 50/65",
       "sport": "AFL",
-      "asking_price": 43.16,
+      "asking_price": 43.03,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 43.16,
+      "landed_aud": 43.03,
       "identity": {
         "player": "Bailey Smith",
         "year": "2024",
@@ -4618,7 +4557,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4627,10 +4566,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/mixed_007-1_txhd76.jpg?v=1735013447",
       "title": "Angus Hastie 2024 Select Supremacy Rookies RPB33 Rookies Platinum Blue RC 54/75",
       "sport": "AFL",
-      "asking_price": 27.75,
+      "asking_price": 27.66,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 27.75,
+      "landed_aud": 27.66,
       "identity": {
         "player": "Angus Hastie",
         "year": "2024",
@@ -4679,7 +4618,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4688,10 +4627,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/afl_001-1_aarpww.jpg?v=1733971875",
       "title": "Andrew Brayshaw 2024 Select Legacy Ultimate FFB24 Footy's Finest Black 7/30",
       "sport": "AFL",
-      "asking_price": 307.67,
+      "asking_price": 306.71,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 307.67,
+      "landed_aud": 306.71,
       "identity": {
         "player": "Andrew Brayshaw",
         "year": "2024",
@@ -4739,7 +4678,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4748,10 +4687,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/afl_016-1_fof5nt.jpg?v=1728356398",
       "title": "Adam Saad 2024 Select Supremacy 25 Gold 50/95",
       "sport": "AFL",
-      "asking_price": 37.0,
+      "asking_price": 36.88,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 37.0,
+      "landed_aud": 36.88,
       "identity": {
         "player": "Adam Saad",
         "year": "2024",
@@ -4799,7 +4738,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4808,10 +4747,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/afl_015-1_szkks6.jpg?v=1728356395",
       "title": "Adam Saad 2024 Select Supremacy 25 Gold 83/95",
       "sport": "AFL",
-      "asking_price": 37.0,
+      "asking_price": 36.88,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 37.0,
+      "landed_aud": 36.88,
       "identity": {
         "player": "Adam Saad",
         "year": "2024",
@@ -4859,7 +4798,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4868,10 +4807,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/products/afl_039-1_k75zcp.jpg?v=1709873073",
       "title": "Bobby Hill 2024 Select Footy Stars FFG17 Future Force Green 89/195",
       "sport": "AFL",
-      "asking_price": 15.42,
+      "asking_price": 15.37,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 15.42,
+      "landed_aud": 15.37,
       "identity": {
         "player": "Bobby Hill",
         "year": "2024",
@@ -4919,7 +4858,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4928,10 +4867,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/products/afl_026-1_i808gs.jpg?v=1709873043",
       "title": "Brisbane Lions 2024 Select Footy Stars Rising Star Predictor Gold Low 004/315",
       "sport": "AFL",
-      "asking_price": 30.21,
+      "asking_price": 30.12,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 30.21,
+      "landed_aud": 30.12,
       "identity": {
         "player": "Brisbane Lions",
         "year": "2024",
@@ -4979,7 +4918,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -4988,10 +4927,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/products/afl_025-1_ybhsnv.jpg?v=1678415346",
       "title": "Andrew Gaff 2023 Select Footy Stars BPG81 Brownlow Predictor Gold 15/260",
       "sport": "AFL",
-      "asking_price": 12.33,
+      "asking_price": 12.29,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 12.33,
+      "landed_aud": 12.29,
       "identity": {
         "player": "Andrew Gaff",
         "year": "2023",
@@ -5039,7 +4978,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -5048,10 +4987,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/products/afl_015-1_abude8.jpg?v=1678415330",
       "title": "Brisbane Lions 2023 Select Footy Stars PPG2 Premiership Predictor Gold 130/260",
       "sport": "AFL",
-      "asking_price": 12.33,
+      "asking_price": 12.29,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 12.33,
+      "landed_aud": 12.29,
       "identity": {
         "player": "Brisbane Lions",
         "year": "2023",
@@ -5099,7 +5038,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "boop",
@@ -5765,7 +5704,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -5826,7 +5765,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -5886,7 +5825,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -5946,7 +5885,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6006,7 +5945,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6066,7 +6005,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6188,12 +6127,12 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
       "external_id": "v1|356384056552|0",
-      "url": "https://www.ebay.com.au/itm/356384056552?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item52fa2524e8:g:X3AAAOSwModnYlMI&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lWZRD6eFyfgdUBuRZC9qGu1MLdIRGeTYXRYjjwZyvpS2r16Hgrx2r5pOIKXYYDr9n5QI1M4UWkco8PsvCSbU6mD6SpA9gmEEQouHgvloO93lkTAukecpd9ExobYER9vjUfDhk9KZPbs%2BtK%2BG8yPoumvF%2Boi9Ykk6hXIrBAdtVWaFbI5tKmMyaqeU0FRCNmDnZITR3Zzo2jE4JR80%2BxwYazbTNKAxHxOTAfqZpqs9fl%2BuewFEuziCaRe0FYX%2FQNFfoBWZNwZKhM%2Fq7oozV2UPYaGMoauQrayY%2F9tjLbbGqdsvQ8wirt3gV24Hj0fsN0tY0%3D",
+      "url": "https://www.ebay.com.au/itm/356384056552?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item52fa2524e8:g:X3AAAOSwModnYlMI&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lWZRD6eFyfgdUBuRZC9qGu1MLdIRGeTYXRYjjwZyvpS2r16Hgrx2r5pOIKXYYDr9n5QI1M4UWkco8PsvCSbU6mD6SpA9gmEEQouHgvloO93lkTAukecpd9ExobYER9vjURS5pqOneGvK%2FPRE0RU8jOobQhUyTQRDlbsmJH%2B92G3NiOTftnDQov0Dwu7VvfWE9OYWQZ%2B8U3ZacjKTAhpyTWA1eWKh20DUdy%2BJUJbIZT52kKoZEZkurEeNMA9i%2FzDw4wCePS6scNqiwuonp5x%2B%2BKO0EiRYr4Vu0z0VfvQ1gcSiRasGH%2FXu%2FpJ1TK8wnFj6c%3D",
       "image_url": "https://i.ebayimg.com/images/g/X3AAAOSwModnYlMI/s-l225.jpg",
       "title": "Trae Young 2018 Panini Donruss Rated Rookie #198 PSA 10",
       "sport": "NBA",
@@ -6249,7 +6188,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6309,7 +6248,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6369,7 +6308,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6429,7 +6368,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6669,7 +6608,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6729,7 +6668,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6789,7 +6728,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6849,7 +6788,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6910,7 +6849,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -6970,7 +6909,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -7030,7 +6969,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -7090,7 +7029,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -7150,7 +7089,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -7210,7 +7149,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -7270,7 +7209,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -7450,7 +7389,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -7571,7 +7510,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -7632,7 +7571,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -8844,7 +8783,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -8904,7 +8843,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -8964,7 +8903,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9025,7 +8964,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9085,7 +9024,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9145,7 +9084,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9205,7 +9144,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9266,7 +9205,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9327,7 +9266,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9388,7 +9327,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9449,7 +9388,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9509,7 +9448,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9569,7 +9508,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9690,7 +9629,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9810,7 +9749,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9870,7 +9809,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9930,7 +9869,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -9990,7 +9929,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -10050,7 +9989,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -10230,7 +10169,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -10408,7 +10347,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -10469,7 +10408,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -10530,7 +10469,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -10589,7 +10528,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -199744,7 +199683,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -199864,7 +199803,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -199925,7 +199864,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -199934,10 +199873,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/mixed_135-1_e93pko.jpg?v=1759730366",
       "title": "Guy McKenna 2025 Select Brilliance B-GM Silver 03/50",
       "sport": "AFL",
-      "asking_price": 107.9,
+      "asking_price": 107.56,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 107.9,
+      "landed_aud": 107.56,
       "identity": {
         "player": "Guy McKenna",
         "year": "2025",
@@ -199985,7 +199924,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -199994,10 +199933,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/mixed_003-1_otmh1a.jpg?v=1730076181",
       "title": "George Wardlaw 2024 Select Supremacy 107 Blue Portraits 46/65",
       "sport": "AFL",
-      "asking_price": 61.04,
+      "asking_price": 60.85,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 61.04,
+      "landed_aud": 60.85,
       "identity": {
         "player": "George Wardlaw",
         "year": "2024",
@@ -200045,7 +199984,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -200054,10 +199993,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/mixed_004-1_sb3xy8_b0e55e2e-3d77-4d30-a2b5-e08fbd083a36.jpg?v=1756859912",
       "title": "Fremantle Dockers 2024 Select Footy Stars CPG6 Coleman Predictor Gold 164/315",
       "sport": "AFL",
-      "asking_price": 15.42,
+      "asking_price": 15.37,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 15.42,
+      "landed_aud": 15.37,
       "identity": {
         "player": "Fremantle Dockers",
         "year": "2024",
@@ -200105,7 +200044,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -200114,10 +200053,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/mixed_041-1_yrxz4x.jpg?v=1745291320",
       "title": "Greater Western Sydney 2025 Select Footy Stars Coleman Predictor Sig Gold /220",
       "sport": "AFL",
-      "asking_price": 122.7,
+      "asking_price": 122.32,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 122.7,
+      "landed_aud": 122.32,
       "identity": {
         "player": "Greater Western",
         "year": "2025",
@@ -200165,7 +200104,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -200174,10 +200113,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/afl_014-1_ps6udb.jpg?v=1728356391",
       "title": "Errol Gulden 2024 Select Supremacy 138 Gold 64/95",
       "sport": "AFL",
-      "asking_price": 46.24,
+      "asking_price": 46.1,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 46.24,
+      "landed_aud": 46.1,
       "identity": {
         "player": "Errol Gulden",
         "year": "2024",
@@ -200225,7 +200164,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -200234,10 +200173,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/products/afl_030-1_l1wvso.jpg?v=1709873059",
       "title": "Hugh McCluggage 2024 Select Footy Stars IGG7 Ignite Gold 93/125",
       "sport": "AFL",
-      "asking_price": 18.49,
+      "asking_price": 18.44,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 18.49,
+      "landed_aud": 18.44,
       "identity": {
         "player": "Hugh McCluggage",
         "year": "2024",
@@ -200285,7 +200224,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -200294,10 +200233,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/products/afl_014-1_eboiks.jpg?v=1697688253",
       "title": "Harris Andrews 2023 Select Footy Stars N21 Numbers Gold 176/255",
       "sport": "AFL",
-      "asking_price": 15.42,
+      "asking_price": 15.37,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 15.42,
+      "landed_aud": 15.37,
       "identity": {
         "player": "Harris Andrews",
         "year": "2023",
@@ -200345,7 +200284,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "boop",
@@ -200586,7 +200525,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -200646,7 +200585,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -200705,7 +200644,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -200827,7 +200766,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -200887,7 +200826,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -200947,7 +200886,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -201012,8 +200951,8 @@
     {
       "source": "ebay",
       "external_id": "v1|376217801040|0",
-      "url": "https://www.ebay.com.au/itm/376217801040?_skw=2025+Greater+Western+Select+Gold+%2F220&hash=item5798541150:g:SoAAAeSwqn9qkfml",
-      "image_url": "https://i.ebayimg.com/images/g/SoAAAeSwqn9qkfml/s-l225.jpg",
+      "url": "https://www.ebay.com.au/itm/376217801040?_skw=2025+Greater+Western+Select+Gold+%2F220&hash=item5798541150:g:MAQAAeSwGdJrCyo6",
+      "image_url": "https://i.ebayimg.com/images/g/MAQAAeSwGdJrCyo6/s-l225.jpg",
       "title": "Greater Western Sydney 2025 Select Footy Stars Coleman Predictor Sig Gold /220",
       "sport": "AFL",
       "asking_price": 199.0,
@@ -201067,13 +201006,13 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
       "external_id": "v1|376605216698|0",
-      "url": "https://www.ebay.com.au/itm/376605216698?_skw=2025+Guy+McKenna+Select+Silver+%2F50&hash=item57af6b8fba:g:tuIAAeSwQUJqkfmZ",
-      "image_url": "https://i.ebayimg.com/images/g/tuIAAeSwQUJqkfmZ/s-l225.jpg",
+      "url": "https://www.ebay.com.au/itm/376605216698?_skw=2025+Guy+McKenna+Select+Silver+%2F50&hash=item57af6b8fba:g:uYUAAeSw0SprC6eZ",
+      "image_url": "https://i.ebayimg.com/images/g/uYUAAeSw0SprC6eZ/s-l225.jpg",
       "title": "Guy McKenna 2025 Select Brilliance B-GM Silver 03/50",
       "sport": "AFL",
       "asking_price": 175.0,
@@ -201127,7 +201066,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -201187,7 +201126,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -201247,7 +201186,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -242313,7 +242252,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -242372,7 +242311,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -242432,7 +242371,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -242441,10 +242380,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/afl_028-1_wd6ecc.jpg?v=1726731425",
       "title": "Jack Sinclair 2024 Select Supremacy 132 Blue Low 09/65",
       "sport": "AFL",
-      "asking_price": 52.41,
+      "asking_price": 52.24,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 52.41,
+      "landed_aud": 52.24,
       "identity": {
         "player": "Jack Sinclair",
         "year": "2024",
@@ -242492,7 +242431,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "thehobby",
@@ -242501,10 +242440,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/products/afl_037-1_kiiwje.jpg?v=1709873064",
       "title": "Jack Steele 2024 Select Footy Stars IGG60 Ignite Gold 119/125",
       "sport": "AFL",
-      "asking_price": 24.66,
+      "asking_price": 24.58,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 24.66,
+      "landed_aud": 24.58,
       "identity": {
         "player": "Jack Steele",
         "year": "2024",
@@ -242552,7 +242491,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "boop",
@@ -242672,7 +242611,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -242732,7 +242671,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -242972,7 +242911,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -243032,7 +242971,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -243092,7 +243031,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -243152,7 +243091,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -243211,7 +243150,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -256118,7 +256057,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -256178,7 +256117,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -256238,7 +256177,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -271027,7 +270966,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -271263,7 +271202,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -273798,10 +273737,10 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0440/6935/5678/files/mixed_133-1_zcgfqj.jpg?v=1759730363",
       "title": "Jake Rogers 2024 Select Supremacy Rookies RPB14 Platinum Blue RC 58/75",
       "sport": "AFL",
-      "asking_price": 18.49,
+      "asking_price": 18.44,
       "shipping": 0.0,
       "currency": "AUD",
-      "landed_aud": 18.49,
+      "landed_aud": 18.44,
       "identity": {
         "player": "Jake Rogers",
         "year": "2024",
@@ -273850,7 +273789,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -273909,7 +273848,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -273970,7 +273909,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -274031,7 +273970,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -274090,7 +274029,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -274149,7 +274088,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -274208,7 +274147,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -274267,7 +274206,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -274326,7 +274265,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -274385,7 +274324,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -274444,7 +274383,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -274503,7 +274442,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -275649,7 +275588,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -275709,7 +275648,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -275769,7 +275708,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -275829,7 +275768,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -277029,7 +276968,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -277089,7 +277028,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -277149,7 +277088,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -277209,7 +277148,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -277270,7 +277209,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -277331,7 +277270,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -277391,7 +277330,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "urbanempire",
@@ -277753,67 +277692,6 @@
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
       "fx_rate_date": "2026-10-04"
-    },
-    {
-      "source": "ebay",
-      "external_id": "v1|304611946374|0",
-      "url": "https://www.ebay.com.au/itm/304611946374?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item46ec496f86:g:o~4AAOSwMGhjC~pC",
-      "image_url": "https://i.ebayimg.com/images/g/o~4AAOSwMGhjC~pC/s-l225.jpg",
-      "title": "2018 Donruss - Trae Young, Rated Rookie RC #198, PSA 10",
-      "sport": "NBA",
-      "asking_price": 82.66,
-      "shipping": 26.59,
-      "currency": "AUD",
-      "landed_aud": 109.25,
-      "identity": {
-        "player": "Trae Young",
-        "year": "2018",
-        "brand": "Donruss",
-        "set_name": "Donruss",
-        "card_number": "198",
-        "parallel": null,
-        "serial_current": null,
-        "serial_total": null,
-        "grader": "PSA",
-        "grade": 10.0,
-        "autograph": false,
-        "memorabilia": false,
-        "rookie": true
-      },
-      "card_family": {
-        "key": "cf_a6cc91510f4748f343ae",
-        "eligible": true,
-        "match_rule": "STRICT_STRUCTURED_IDENTITY_V2",
-        "match_confidence": 1.0,
-        "match_reasons": [
-          "same player",
-          "same year",
-          "same brand/product",
-          "same card number",
-          "same grading state",
-          "same rookie state"
-        ],
-        "canonical_components": {
-          "sport": "nba",
-          "player": "traeyoung",
-          "year": "2018",
-          "brand": "donruss",
-          "product": "donruss",
-          "card_number": "198",
-          "parallel": "",
-          "serial_total": "",
-          "grader": "psa",
-          "grade": "10",
-          "autograph": "0",
-          "memorabilia": "0",
-          "rookie": "1"
-        }
-      },
-      "history": null,
-      "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
-      "fx_status": "AUD_NATIVE",
-      "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
     },
     {
       "source": "ebay",
@@ -323311,7 +323189,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "sportscardstore",
@@ -323859,7 +323737,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -323919,7 +323797,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -341063,7 +340941,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -341124,7 +341002,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -341185,7 +341063,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -341246,7 +341124,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -341307,7 +341185,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -341368,7 +341246,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -341429,7 +341307,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "eastside",
@@ -358636,7 +358514,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -358697,7 +358575,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "cherry",
@@ -359125,7 +359003,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "eastside",
@@ -359185,7 +359063,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "eastside",
@@ -359245,7 +359123,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "eastside",
@@ -359305,7 +359183,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -359366,7 +359244,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -359426,7 +359304,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -359486,7 +359364,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -359546,7 +359424,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -359606,12 +359484,12 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
       "external_id": "v1|117545758995|0",
-      "url": "https://www.ebay.com.au/itm/117545758995?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item1b5e45f113:g:dQ4AAeSwH69rCcHP",
+      "url": "https://www.ebay.com.au/itm/117545758995?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item1b5e45f113:g:dQ4AAeSwH69rCcHP&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mTYRzp3o1ZravgqCLs0S7fLIO7TovLcSW6VXaaoKoG%2FzxR4HiFLPqwiQehJr%2Fxuhseq3%2FcJlfvcVVMXQHHoRJ8mXC3m5EZIqNalCrSBoxeNsZjJmDLdN768MfRxwRwYQ3wDElLVqsQn9JrnTA6w9X%2FdLfRidQvs%2Fo1XF40v1pEN0EKyuwcbY%2BKWkzokO0slrY5IYeAucz%2F3TZVVWZG%2FD9oPBFTO2yqDkAq3pgGDknvWVKebeIL5VUzpu307VdmdzI%2BrtSltGUwwLRcHjq7Cqi75JPum%2BFUfLC3qxx14dkwcbc06uXaS6zvmtFJP2qsxDg%3D",
       "image_url": "https://i.ebayimg.com/images/g/dQ4AAeSwH69rCcHP/s-l225.jpg",
       "title": "2018 Panini Donruss Trae Young Rated Rookie #198 PSA 10 GEM MINT Atlanta Hawks ",
       "sport": "NBA",
@@ -359667,7 +359545,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -359728,129 +359606,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
-    },
-    {
-      "source": "ebay",
-      "external_id": "v1|397287441924|0",
-      "url": "https://www.ebay.com.au/itm/397287441924?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item5c802d4604:g:JwQAAOSwMUdl~EDY",
-      "image_url": "https://i.ebayimg.com/images/g/JwQAAOSwMUdl~EDY/s-l225.jpg",
-      "title": "2018 Panini Donruss Trae Young Rated Rookie RC #198 PSA 10 Gem Mint Hawks",
-      "sport": "NBA",
-      "asking_price": 49.62,
-      "shipping": 26.4,
-      "currency": "AUD",
-      "landed_aud": 76.02,
-      "identity": {
-        "player": "Trae Young",
-        "year": "2018",
-        "brand": "Donruss",
-        "set_name": "Donruss",
-        "card_number": "198",
-        "parallel": null,
-        "serial_current": null,
-        "serial_total": null,
-        "grader": "PSA",
-        "grade": 10.0,
-        "autograph": false,
-        "memorabilia": false,
-        "rookie": true
-      },
-      "card_family": {
-        "key": "cf_a6cc91510f4748f343ae",
-        "eligible": true,
-        "match_rule": "STRICT_STRUCTURED_IDENTITY_V2",
-        "match_confidence": 1.0,
-        "match_reasons": [
-          "same player",
-          "same year",
-          "same brand/product",
-          "same card number",
-          "same grading state",
-          "same rookie state"
-        ],
-        "canonical_components": {
-          "sport": "nba",
-          "player": "traeyoung",
-          "year": "2018",
-          "brand": "donruss",
-          "product": "donruss",
-          "card_number": "198",
-          "parallel": "",
-          "serial_total": "",
-          "grader": "psa",
-          "grade": "10",
-          "autograph": "0",
-          "memorabilia": "0",
-          "rookie": "1"
-        }
-      },
-      "history": null,
-      "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
-      "fx_status": "AUD_NATIVE",
-      "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
-    },
-    {
-      "source": "ebay",
-      "external_id": "v1|206560156458|0",
-      "url": "https://www.ebay.com.au/itm/206560156458?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item3017f1db2a:g:gnoAAeSw3c5qqhvX",
-      "image_url": "https://i.ebayimg.com/images/g/gnoAAeSw3c5qqhvX/s-l225.jpg",
-      "title": "2018 Donruss #198 Trae Young Rated Rookie RC PSA 10",
-      "sport": "NBA",
-      "asking_price": 57.9,
-      "shipping": 33.27,
-      "currency": "AUD",
-      "landed_aud": 91.17,
-      "identity": {
-        "player": "Trae Young",
-        "year": "2018",
-        "brand": "Donruss",
-        "set_name": "Donruss",
-        "card_number": "198",
-        "parallel": null,
-        "serial_current": null,
-        "serial_total": null,
-        "grader": "PSA",
-        "grade": 10.0,
-        "autograph": false,
-        "memorabilia": false,
-        "rookie": true
-      },
-      "card_family": {
-        "key": "cf_a6cc91510f4748f343ae",
-        "eligible": true,
-        "match_rule": "STRICT_STRUCTURED_IDENTITY_V2",
-        "match_confidence": 1.0,
-        "match_reasons": [
-          "same player",
-          "same year",
-          "same brand/product",
-          "same card number",
-          "same grading state",
-          "same rookie state"
-        ],
-        "canonical_components": {
-          "sport": "nba",
-          "player": "traeyoung",
-          "year": "2018",
-          "brand": "donruss",
-          "product": "donruss",
-          "card_number": "198",
-          "parallel": "",
-          "serial_total": "",
-          "grader": "psa",
-          "grade": "10",
-          "autograph": "0",
-          "memorabilia": "0",
-          "rookie": "1"
-        }
-      },
-      "history": null,
-      "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
-      "fx_status": "AUD_NATIVE",
-      "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "ebay",
@@ -359910,7 +359666,7 @@
       "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
-      "fx_rate_date": "2026-11-28"
+      "fx_rate_date": "2026-11-30"
     },
     {
       "source": "urbanempire",
@@ -378224,6 +377980,66 @@
       "fx_status": "AUD_NATIVE",
       "fx_source": "AUD_NATIVE",
       "fx_rate_date": "2026-11-29"
+    },
+    {
+      "source": "ebay",
+      "external_id": "v1|366845241835|0",
+      "url": "https://www.ebay.com.au/itm/366845241835?_skw=2025-26+Cooper+Flagg+Topps+Finest+1&hash=item5569ae29eb:g:vkkAAeSwh7RrCu9x",
+      "image_url": "https://i.ebayimg.com/images/g/vkkAAeSwh7RrCu9x/s-l225.jpg",
+      "title": "2025-26 Topps Finest Cooper Flagg #1 Common Rookie RC Mavericks &11191",
+      "sport": "NBA",
+      "asking_price": 29.78,
+      "shipping": 13.22,
+      "currency": "AUD",
+      "landed_aud": 43.0,
+      "identity": {
+        "player": "Cooper Flagg",
+        "year": "2025-26",
+        "brand": "Topps Finest",
+        "set_name": "Topps Finest",
+        "card_number": "1",
+        "parallel": null,
+        "serial_current": null,
+        "serial_total": null,
+        "grader": null,
+        "grade": null,
+        "autograph": false,
+        "memorabilia": false,
+        "rookie": true
+      },
+      "card_family": {
+        "key": "cf_e5e5c997e0e83e4aa498",
+        "eligible": true,
+        "match_rule": "STRICT_STRUCTURED_IDENTITY_V2",
+        "match_confidence": 1.0,
+        "match_reasons": [
+          "same player",
+          "same year",
+          "same brand/product",
+          "same card number",
+          "same rookie state"
+        ],
+        "canonical_components": {
+          "sport": "nba",
+          "player": "cooperflagg",
+          "year": "202526",
+          "brand": "toppsfinest",
+          "product": "toppsfinest",
+          "card_number": "1",
+          "parallel": "",
+          "serial_total": "",
+          "grader": "",
+          "grade": "",
+          "autograph": "0",
+          "memorabilia": "0",
+          "rookie": "1"
+        }
+      },
+      "history": null,
+      "research_status": "NOT_RESEARCHED_IN_THIS_SCAN",
+      "fx_status": "AUD_NATIVE",
+      "fx_source": "AUD_NATIVE",
+      "fx_rate_date": "2026-11-30"
     }
   ],
   "comparison_groups": [
@@ -378457,31 +378273,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 307.67,
-      "median_active_ask_aud": 408.33,
+      "lowest_active_ask_aud": 306.71,
+      "median_active_ask_aud": 407.85,
       "highest_active_ask_aud": 508.99,
-      "spread_aud": 201.32,
-      "spread_pct": 65.43,
+      "spread_aud": 202.28,
+      "spread_pct": 65.95,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9755204976940",
       "cheapest_url": "https://thehobby.com.au/products/skucard21467",
-      "cheapest_landed_aud": 307.67,
+      "cheapest_landed_aud": 306.71,
       "next_best_store": "ebay",
       "next_best_landed_aud": 508.99,
-      "saving_vs_next_best_aud": 201.32,
-      "saving_vs_next_best_pct": 39.55,
-      "saving_vs_median_aud": 100.66,
-      "saving_vs_median_pct": 24.65,
-      "saving_vs_highest_aud": 201.32,
-      "saving_vs_highest_pct": 39.55,
+      "saving_vs_next_best_aud": 202.28,
+      "saving_vs_next_best_pct": 39.74,
+      "saving_vs_median_aud": 101.14,
+      "saving_vs_median_pct": 24.8,
+      "saving_vs_highest_aud": 202.28,
+      "saving_vs_highest_pct": 39.74,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9755204976940",
           "url": "https://thehobby.com.au/products/skucard21467",
           "title": "Andrew Brayshaw 2024 Select Legacy Ultimate FFB24 Footy's Finest Black 7/30",
-          "landed_aud": 307.67,
-          "asking_price": 307.67,
+          "landed_aud": 306.71,
+          "asking_price": 306.71,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -378540,31 +378356,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 277.45,
-      "median_active_ask_aud": 368.72,
+      "lowest_active_ask_aud": 276.59,
+      "median_active_ask_aud": 368.29,
       "highest_active_ask_aud": 459.99,
-      "spread_aud": 182.54,
-      "spread_pct": 65.79,
+      "spread_aud": 183.4,
+      "spread_pct": 66.31,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9351749337388",
       "cheapest_url": "https://thehobby.com.au/products/skucard18527",
-      "cheapest_landed_aud": 277.45,
+      "cheapest_landed_aud": 276.59,
       "next_best_store": "ebay",
       "next_best_landed_aud": 459.99,
-      "saving_vs_next_best_aud": 182.54,
-      "saving_vs_next_best_pct": 39.68,
-      "saving_vs_median_aud": 91.27,
-      "saving_vs_median_pct": 24.75,
-      "saving_vs_highest_aud": 182.54,
-      "saving_vs_highest_pct": 39.68,
+      "saving_vs_next_best_aud": 183.4,
+      "saving_vs_next_best_pct": 39.87,
+      "saving_vs_median_aud": 91.7,
+      "saving_vs_median_pct": 24.9,
+      "saving_vs_highest_aud": 183.4,
+      "saving_vs_highest_pct": 39.87,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9351749337388",
           "url": "https://thehobby.com.au/products/skucard18527",
           "title": "Charlie Cameron 2024 Select Brilliance SS4 Superstars Gold Low 03/25",
-          "landed_aud": 277.45,
-          "asking_price": 277.45,
+          "landed_aud": 276.59,
+          "asking_price": 276.59,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -378957,7 +378773,7 @@
       "year": "2018",
       "product": "Prizm",
       "store_count": 2,
-      "listing_count": 10,
+      "listing_count": 9,
       "stores": [
         "cherry",
         "ebay"
@@ -378968,8 +378784,8 @@
       "spread_aud": 18.0,
       "spread_pct": 36.01,
       "cheapest_store": "cherry",
-      "cheapest_external_id": "9094459916342",
-      "cheapest_url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-437",
+      "cheapest_external_id": "9094465880118",
+      "cheapest_url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-091",
       "cheapest_landed_aud": 49.99,
       "next_best_store": "cherry",
       "next_best_landed_aud": 49.99,
@@ -378980,82 +378796,6 @@
       "saving_vs_highest_aud": 18.0,
       "saving_vs_highest_pct": 26.47,
       "listings": [
-        {
-          "source": "cherry",
-          "external_id": "9094459916342",
-          "url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-437",
-          "title": "2018 Prizm TRAE YOUNG Rookie Base #78 PSA 10 (437)",
-          "landed_aud": 49.99,
-          "asking_price": 49.99,
-          "shipping": 0.0,
-          "currency": "AUD",
-          "card_number": "78",
-          "parallel": null,
-          "serial_total": null,
-          "grader": "PSA",
-          "grade": 10.0,
-          "rookie": true,
-          "autograph": false,
-          "memorabilia": false,
-          "title_guard": ""
-        },
-        {
-          "source": "cherry",
-          "external_id": "9094458703926",
-          "url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-176",
-          "title": "2018 Prizm TRAE YOUNG Rookie Base #78 PSA 10 (176)",
-          "landed_aud": 49.99,
-          "asking_price": 49.99,
-          "shipping": 0.0,
-          "currency": "AUD",
-          "card_number": "78",
-          "parallel": null,
-          "serial_total": null,
-          "grader": "PSA",
-          "grade": 10.0,
-          "rookie": true,
-          "autograph": false,
-          "memorabilia": false,
-          "title_guard": ""
-        },
-        {
-          "source": "cherry",
-          "external_id": "9094458409014",
-          "url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-104",
-          "title": "2018 Prizm TRAE YOUNG Rookie Base #78 PSA 10 (104)",
-          "landed_aud": 49.99,
-          "asking_price": 49.99,
-          "shipping": 0.0,
-          "currency": "AUD",
-          "card_number": "78",
-          "parallel": null,
-          "serial_total": null,
-          "grader": "PSA",
-          "grade": 10.0,
-          "rookie": true,
-          "autograph": false,
-          "memorabilia": false,
-          "title_guard": ""
-        },
-        {
-          "source": "cherry",
-          "external_id": "9094457851958",
-          "url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-368",
-          "title": "2018 Prizm TRAE YOUNG Rookie Base #78 PSA 10 (368)",
-          "landed_aud": 49.99,
-          "asking_price": 49.99,
-          "shipping": 0.0,
-          "currency": "AUD",
-          "card_number": "78",
-          "parallel": null,
-          "serial_total": null,
-          "grader": "PSA",
-          "grade": 10.0,
-          "rookie": true,
-          "autograph": false,
-          "memorabilia": false,
-          "title_guard": ""
-        },
         {
           "source": "cherry",
           "external_id": "9094465880118",
@@ -379152,6 +378892,63 @@
           "title_guard": ""
         },
         {
+          "source": "cherry",
+          "external_id": "9094458703926",
+          "url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-176",
+          "title": "2018 Prizm TRAE YOUNG Rookie Base #78 PSA 10 (176)",
+          "landed_aud": 49.99,
+          "asking_price": 49.99,
+          "shipping": 0.0,
+          "currency": "AUD",
+          "card_number": "78",
+          "parallel": null,
+          "serial_total": null,
+          "grader": "PSA",
+          "grade": 10.0,
+          "rookie": true,
+          "autograph": false,
+          "memorabilia": false,
+          "title_guard": ""
+        },
+        {
+          "source": "cherry",
+          "external_id": "9094458409014",
+          "url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-104",
+          "title": "2018 Prizm TRAE YOUNG Rookie Base #78 PSA 10 (104)",
+          "landed_aud": 49.99,
+          "asking_price": 49.99,
+          "shipping": 0.0,
+          "currency": "AUD",
+          "card_number": "78",
+          "parallel": null,
+          "serial_total": null,
+          "grader": "PSA",
+          "grade": 10.0,
+          "rookie": true,
+          "autograph": false,
+          "memorabilia": false,
+          "title_guard": ""
+        },
+        {
+          "source": "cherry",
+          "external_id": "9094457851958",
+          "url": "https://www.cherrycollectables.com.au/products/2018-prizm-trae-young-rookie-base-78-psa-10-368",
+          "title": "2018 Prizm TRAE YOUNG Rookie Base #78 PSA 10 (368)",
+          "landed_aud": 49.99,
+          "asking_price": 49.99,
+          "shipping": 0.0,
+          "currency": "AUD",
+          "card_number": "78",
+          "parallel": null,
+          "serial_total": null,
+          "grader": "PSA",
+          "grade": 10.0,
+          "rookie": true,
+          "autograph": false,
+          "memorabilia": false,
+          "title_guard": ""
+        },
+        {
           "source": "ebay",
           "external_id": "v1|206699213189|0",
           "url": "https://www.ebay.com.au/itm/206699213189?_skw=2018+Trae+Young+Prizm+78+PSA+10&hash=item30203bb185:g:CXIAAeSwwidq95Em",
@@ -379193,13 +378990,13 @@
       "year": "2018",
       "product": "Donruss",
       "store_count": 2,
-      "listing_count": 13,
+      "listing_count": 10,
       "stores": [
         "cherry",
         "ebay"
       ],
       "lowest_active_ask_aud": 49.99,
-      "median_active_ask_aud": 76.02,
+      "median_active_ask_aud": 61.96,
       "highest_active_ask_aud": 417.57,
       "spread_aud": 367.58,
       "spread_pct": 735.31,
@@ -379211,8 +379008,8 @@
       "next_best_landed_aud": 49.99,
       "saving_vs_next_best_aud": 0.0,
       "saving_vs_next_best_pct": 0.0,
-      "saving_vs_median_aud": 26.03,
-      "saving_vs_median_pct": 34.24,
+      "saving_vs_median_aud": 11.97,
+      "saving_vs_median_pct": 19.32,
       "saving_vs_highest_aud": 367.58,
       "saving_vs_highest_pct": 88.03,
       "listings": [
@@ -379332,25 +379129,6 @@
         },
         {
           "source": "ebay",
-          "external_id": "v1|397287441924|0",
-          "url": "https://www.ebay.com.au/itm/397287441924?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item5c802d4604:g:JwQAAOSwMUdl~EDY",
-          "title": "2018 Panini Donruss Trae Young Rated Rookie RC #198 PSA 10 Gem Mint Hawks",
-          "landed_aud": 76.02,
-          "asking_price": 49.62,
-          "shipping": 26.4,
-          "currency": "AUD",
-          "card_number": "198",
-          "parallel": null,
-          "serial_total": null,
-          "grader": "PSA",
-          "grade": 10.0,
-          "rookie": true,
-          "autograph": false,
-          "memorabilia": false,
-          "title_guard": ""
-        },
-        {
-          "source": "ebay",
           "external_id": "v1|355910241080|0",
           "url": "https://www.ebay.com.au/itm/355910241080?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item52dde74b38:g:TEoAAOSwyqxmqDOd",
           "title": "TRAE YOUNG  2018 Panini Donruss Rated Rookie #198 RC PSA 10, Atlanta Hawks",
@@ -379370,46 +379148,8 @@
         },
         {
           "source": "ebay",
-          "external_id": "v1|206560156458|0",
-          "url": "https://www.ebay.com.au/itm/206560156458?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item3017f1db2a:g:gnoAAeSw3c5qqhvX",
-          "title": "2018 Donruss #198 Trae Young Rated Rookie RC PSA 10",
-          "landed_aud": 91.17,
-          "asking_price": 57.9,
-          "shipping": 33.27,
-          "currency": "AUD",
-          "card_number": "198",
-          "parallel": null,
-          "serial_total": null,
-          "grader": "PSA",
-          "grade": 10.0,
-          "rookie": true,
-          "autograph": false,
-          "memorabilia": false,
-          "title_guard": ""
-        },
-        {
-          "source": "ebay",
-          "external_id": "v1|304611946374|0",
-          "url": "https://www.ebay.com.au/itm/304611946374?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item46ec496f86:g:o~4AAOSwMGhjC~pC",
-          "title": "2018 Donruss - Trae Young, Rated Rookie RC #198, PSA 10",
-          "landed_aud": 109.25,
-          "asking_price": 82.66,
-          "shipping": 26.59,
-          "currency": "AUD",
-          "card_number": "198",
-          "parallel": null,
-          "serial_total": null,
-          "grader": "PSA",
-          "grade": 10.0,
-          "rookie": true,
-          "autograph": false,
-          "memorabilia": false,
-          "title_guard": ""
-        },
-        {
-          "source": "ebay",
           "external_id": "v1|356384056552|0",
-          "url": "https://www.ebay.com.au/itm/356384056552?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item52fa2524e8:g:X3AAAOSwModnYlMI&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lWZRD6eFyfgdUBuRZC9qGu1MLdIRGeTYXRYjjwZyvpS2r16Hgrx2r5pOIKXYYDr9n5QI1M4UWkco8PsvCSbU6mD6SpA9gmEEQouHgvloO93lkTAukecpd9ExobYER9vjUfDhk9KZPbs%2BtK%2BG8yPoumvF%2Boi9Ykk6hXIrBAdtVWaFbI5tKmMyaqeU0FRCNmDnZITR3Zzo2jE4JR80%2BxwYazbTNKAxHxOTAfqZpqs9fl%2BuewFEuziCaRe0FYX%2FQNFfoBWZNwZKhM%2Fq7oozV2UPYaGMoauQrayY%2F9tjLbbGqdsvQ8wirt3gV24Hj0fsN0tY0%3D",
+          "url": "https://www.ebay.com.au/itm/356384056552?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item52fa2524e8:g:X3AAAOSwModnYlMI&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lWZRD6eFyfgdUBuRZC9qGu1MLdIRGeTYXRYjjwZyvpS2r16Hgrx2r5pOIKXYYDr9n5QI1M4UWkco8PsvCSbU6mD6SpA9gmEEQouHgvloO93lkTAukecpd9ExobYER9vjURS5pqOneGvK%2FPRE0RU8jOobQhUyTQRDlbsmJH%2B92G3NiOTftnDQov0Dwu7VvfWE9OYWQZ%2B8U3ZacjKTAhpyTWA1eWKh20DUdy%2BJUJbIZT52kKoZEZkurEeNMA9i%2FzDw4wCePS6scNqiwuonp5x%2B%2BKO0EiRYr4Vu0z0VfvQ1gcSiRasGH%2FXu%2FpJ1TK8wnFj6c%3D",
           "title": "Trae Young 2018 Panini Donruss Rated Rookie #198 PSA 10",
           "landed_aud": 132.87,
           "asking_price": 99.28,
@@ -379428,7 +379168,7 @@
         {
           "source": "ebay",
           "external_id": "v1|117545758995|0",
-          "url": "https://www.ebay.com.au/itm/117545758995?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item1b5e45f113:g:dQ4AAeSwH69rCcHP",
+          "url": "https://www.ebay.com.au/itm/117545758995?_skw=2018+Trae+Young+Donruss+198+PSA+10&hash=item1b5e45f113:g:dQ4AAeSwH69rCcHP&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mTYRzp3o1ZravgqCLs0S7fLIO7TovLcSW6VXaaoKoG%2FzxR4HiFLPqwiQehJr%2Fxuhseq3%2FcJlfvcVVMXQHHoRJ8mXC3m5EZIqNalCrSBoxeNsZjJmDLdN768MfRxwRwYQ3wDElLVqsQn9JrnTA6w9X%2FdLfRidQvs%2Fo1XF40v1pEN0EKyuwcbY%2BKWkzokO0slrY5IYeAucz%2F3TZVVWZG%2FD9oPBFTO2yqDkAq3pgGDknvWVKebeIL5VUzpu307VdmdzI%2BrtSltGUwwLRcHjq7Cqi75JPum%2BFUfLC3qxx14dkwcbc06uXaS6zvmtFJP2qsxDg%3D",
           "title": "2018 Panini Donruss Trae Young Rated Rookie #198 PSA 10 GEM MINT Atlanta Hawks ",
           "landed_aud": 146.89,
           "asking_price": 114.17,
@@ -380129,31 +379869,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 43.16,
-      "median_active_ask_aud": 61.57,
+      "lowest_active_ask_aud": 43.03,
+      "median_active_ask_aud": 61.51,
       "highest_active_ask_aud": 79.99,
-      "spread_aud": 36.83,
-      "spread_pct": 85.33,
+      "spread_aud": 36.96,
+      "spread_pct": 85.89,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9648118169900",
       "cheapest_url": "https://thehobby.com.au/products/skucard20220",
-      "cheapest_landed_aud": 43.16,
+      "cheapest_landed_aud": 43.03,
       "next_best_store": "ebay",
       "next_best_landed_aud": 79.99,
-      "saving_vs_next_best_aud": 36.83,
-      "saving_vs_next_best_pct": 46.04,
-      "saving_vs_median_aud": 18.41,
-      "saving_vs_median_pct": 29.9,
-      "saving_vs_highest_aud": 36.83,
-      "saving_vs_highest_pct": 46.04,
+      "saving_vs_next_best_aud": 36.96,
+      "saving_vs_next_best_pct": 46.21,
+      "saving_vs_median_aud": 18.48,
+      "saving_vs_median_pct": 30.04,
+      "saving_vs_highest_aud": 36.96,
+      "saving_vs_highest_pct": 46.21,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9648118169900",
           "url": "https://thehobby.com.au/products/skucard20220",
           "title": "Bailey Smith 2024 Select Supremacy 160 Blue 50/65",
-          "landed_aud": 43.16,
-          "asking_price": 43.16,
+          "landed_aud": 43.03,
+          "asking_price": 43.03,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -380212,31 +379952,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 37.0,
-      "median_active_ask_aud": 53.49,
+      "lowest_active_ask_aud": 36.88,
+      "median_active_ask_aud": 53.44,
       "highest_active_ask_aud": 69.99,
-      "spread_aud": 32.99,
-      "spread_pct": 89.16,
+      "spread_aud": 33.11,
+      "spread_pct": 89.78,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9675228807468",
       "cheapest_url": "https://thehobby.com.au/products/skucard20329",
-      "cheapest_landed_aud": 37.0,
+      "cheapest_landed_aud": 36.88,
       "next_best_store": "thehobby",
-      "next_best_landed_aud": 37.0,
+      "next_best_landed_aud": 36.88,
       "saving_vs_next_best_aud": 0.0,
       "saving_vs_next_best_pct": 0.0,
-      "saving_vs_median_aud": 16.49,
-      "saving_vs_median_pct": 30.83,
-      "saving_vs_highest_aud": 32.99,
-      "saving_vs_highest_pct": 47.14,
+      "saving_vs_median_aud": 16.55,
+      "saving_vs_median_pct": 30.97,
+      "saving_vs_highest_aud": 33.11,
+      "saving_vs_highest_pct": 47.31,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9675228807468",
           "url": "https://thehobby.com.au/products/skucard20329",
           "title": "Adam Saad 2024 Select Supremacy 25 Gold 50/95",
-          "landed_aud": 37.0,
-          "asking_price": 37.0,
+          "landed_aud": 36.88,
+          "asking_price": 36.88,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -380254,28 +379994,9 @@
           "external_id": "9675228774700",
           "url": "https://thehobby.com.au/products/skucard20328",
           "title": "Adam Saad 2024 Select Supremacy 25 Gold 83/95",
-          "landed_aud": 37.0,
-          "asking_price": 37.0,
+          "landed_aud": 36.88,
+          "asking_price": 36.88,
           "shipping": 0.0,
-          "currency": "AUD",
-          "card_number": null,
-          "parallel": "Gold",
-          "serial_total": 95,
-          "grader": null,
-          "grade": null,
-          "rookie": false,
-          "autograph": false,
-          "memorabilia": false,
-          "title_guard": "25"
-        },
-        {
-          "source": "ebay",
-          "external_id": "v1|375698886885|0",
-          "url": "https://www.ebay.com.au/itm/375698886885?_skw=2024+Adam+Saad+Select+Gold+%2F95&hash=item57796610e5:g:~TgAAeSwiipqkfOC",
-          "title": "Adam Saad 2024 Select Supremacy 25 Gold 83/95",
-          "landed_aud": 69.99,
-          "asking_price": 60.0,
-          "shipping": 9.99,
           "currency": "AUD",
           "card_number": null,
           "parallel": "Gold",
@@ -380292,6 +380013,25 @@
           "external_id": "v1|375698886890|0",
           "url": "https://www.ebay.com.au/itm/375698886890?_skw=2024+Adam+Saad+Select+Gold+%2F95&hash=item57796610ea:g:H1MAAeSwdABqkfJi",
           "title": "Adam Saad 2024 Select Supremacy 25 Gold 50/95",
+          "landed_aud": 69.99,
+          "asking_price": 60.0,
+          "shipping": 9.99,
+          "currency": "AUD",
+          "card_number": null,
+          "parallel": "Gold",
+          "serial_total": 95,
+          "grader": null,
+          "grade": null,
+          "rookie": false,
+          "autograph": false,
+          "memorabilia": false,
+          "title_guard": "25"
+        },
+        {
+          "source": "ebay",
+          "external_id": "v1|375698886885|0",
+          "url": "https://www.ebay.com.au/itm/375698886885?_skw=2024+Adam+Saad+Select+Gold+%2F95&hash=item57796610e5:g:~TgAAeSwiipqkfOC",
+          "title": "Adam Saad 2024 Select Supremacy 25 Gold 83/95",
           "landed_aud": 69.99,
           "asking_price": 60.0,
           "shipping": 9.99,
@@ -380556,31 +380296,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 30.21,
-      "median_active_ask_aud": 44.6,
+      "lowest_active_ask_aud": 30.12,
+      "median_active_ask_aud": 44.55,
       "highest_active_ask_aud": 58.99,
-      "spread_aud": 28.78,
-      "spread_pct": 95.27,
+      "spread_aud": 28.87,
+      "spread_pct": 95.85,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9080376787244",
       "cheapest_url": "https://thehobby.com.au/products/skucard17157",
-      "cheapest_landed_aud": 30.21,
+      "cheapest_landed_aud": 30.12,
       "next_best_store": "ebay",
       "next_best_landed_aud": 58.99,
-      "saving_vs_next_best_aud": 28.78,
-      "saving_vs_next_best_pct": 48.79,
-      "saving_vs_median_aud": 14.39,
-      "saving_vs_median_pct": 32.26,
-      "saving_vs_highest_aud": 28.78,
-      "saving_vs_highest_pct": 48.79,
+      "saving_vs_next_best_aud": 28.87,
+      "saving_vs_next_best_pct": 48.94,
+      "saving_vs_median_aud": 14.43,
+      "saving_vs_median_pct": 32.39,
+      "saving_vs_highest_aud": 28.87,
+      "saving_vs_highest_pct": 48.94,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9080376787244",
           "url": "https://thehobby.com.au/products/skucard17157",
           "title": "Brisbane Lions 2024 Select Footy Stars Rising Star Predictor Gold Low 004/315",
-          "landed_aud": 30.21,
-          "asking_price": 30.21,
+          "landed_aud": 30.12,
+          "asking_price": 30.12,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -380640,31 +380380,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 27.75,
+      "lowest_active_ask_aud": 27.66,
       "median_active_ask_aud": 31.44,
       "highest_active_ask_aud": 54.99,
-      "spread_aud": 27.24,
-      "spread_pct": 98.16,
+      "spread_aud": 27.33,
+      "spread_pct": 98.81,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9772162646316",
       "cheapest_url": "https://thehobby.com.au/products/skucard22012",
-      "cheapest_landed_aud": 27.75,
+      "cheapest_landed_aud": 27.66,
       "next_best_store": "ebay",
       "next_best_landed_aud": 29.0,
-      "saving_vs_next_best_aud": 1.25,
-      "saving_vs_next_best_pct": 4.31,
-      "saving_vs_median_aud": 3.69,
-      "saving_vs_median_pct": 11.74,
-      "saving_vs_highest_aud": 27.24,
-      "saving_vs_highest_pct": 49.54,
+      "saving_vs_next_best_aud": 1.34,
+      "saving_vs_next_best_pct": 4.62,
+      "saving_vs_median_aud": 3.78,
+      "saving_vs_median_pct": 12.02,
+      "saving_vs_highest_aud": 27.33,
+      "saving_vs_highest_pct": 49.7,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9772162646316",
           "url": "https://thehobby.com.au/products/skucard22012",
           "title": "Angus Hastie 2024 Select Supremacy Rookies RPB33 Rookies Platinum Blue RC 54/75",
-          "landed_aud": 27.75,
-          "asking_price": 27.75,
+          "landed_aud": 27.66,
+          "asking_price": 27.66,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -381016,31 +380756,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 12.33,
+      "lowest_active_ask_aud": 12.29,
       "median_active_ask_aud": 24.0,
       "highest_active_ask_aud": 27.8,
-      "spread_aud": 15.47,
-      "spread_pct": 125.47,
+      "spread_aud": 15.51,
+      "spread_pct": 126.2,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "8201247064364",
       "cheapest_url": "https://thehobby.com.au/products/card-13876",
-      "cheapest_landed_aud": 12.33,
+      "cheapest_landed_aud": 12.29,
       "next_best_store": "ebay",
       "next_best_landed_aud": 24.0,
-      "saving_vs_next_best_aud": 11.67,
-      "saving_vs_next_best_pct": 48.62,
-      "saving_vs_median_aud": 11.67,
-      "saving_vs_median_pct": 48.62,
-      "saving_vs_highest_aud": 15.47,
-      "saving_vs_highest_pct": 55.65,
+      "saving_vs_next_best_aud": 11.71,
+      "saving_vs_next_best_pct": 48.79,
+      "saving_vs_median_aud": 11.71,
+      "saving_vs_median_pct": 48.79,
+      "saving_vs_highest_aud": 15.51,
+      "saving_vs_highest_pct": 55.79,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "8201247064364",
           "url": "https://thehobby.com.au/products/card-13876",
           "title": "Brisbane Lions 2023 Select Footy Stars PPG2 Premiership Predictor Gold 130/260",
-          "landed_aud": 12.33,
-          "asking_price": 12.33,
+          "landed_aud": 12.29,
+          "asking_price": 12.29,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -381118,31 +380858,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 15.42,
-      "median_active_ask_aud": 22.21,
+      "lowest_active_ask_aud": 15.37,
+      "median_active_ask_aud": 22.18,
       "highest_active_ask_aud": 29.0,
-      "spread_aud": 13.58,
-      "spread_pct": 88.07,
+      "spread_aud": 13.63,
+      "spread_pct": 88.68,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9080380752172",
       "cheapest_url": "https://thehobby.com.au/products/skucard17164",
-      "cheapest_landed_aud": 15.42,
+      "cheapest_landed_aud": 15.37,
       "next_best_store": "ebay",
       "next_best_landed_aud": 29.0,
-      "saving_vs_next_best_aud": 13.58,
-      "saving_vs_next_best_pct": 46.83,
-      "saving_vs_median_aud": 6.79,
-      "saving_vs_median_pct": 30.57,
-      "saving_vs_highest_aud": 13.58,
-      "saving_vs_highest_pct": 46.83,
+      "saving_vs_next_best_aud": 13.63,
+      "saving_vs_next_best_pct": 47.0,
+      "saving_vs_median_aud": 6.81,
+      "saving_vs_median_pct": 30.7,
+      "saving_vs_highest_aud": 13.63,
+      "saving_vs_highest_pct": 47.0,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9080380752172",
           "url": "https://thehobby.com.au/products/skucard17164",
           "title": "Bobby Hill 2024 Select Footy Stars FFG17 Future Force Green 89/195",
-          "landed_aud": 15.42,
-          "asking_price": 15.42,
+          "landed_aud": 15.37,
+          "asking_price": 15.37,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -381322,31 +381062,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 12.33,
+      "lowest_active_ask_aud": 12.29,
       "median_active_ask_aud": 13.5,
       "highest_active_ask_aud": 24.0,
-      "spread_aud": 11.67,
-      "spread_pct": 94.65,
+      "spread_aud": 11.71,
+      "spread_pct": 95.28,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "8201248375084",
       "cheapest_url": "https://thehobby.com.au/products/card-13880",
-      "cheapest_landed_aud": 12.33,
+      "cheapest_landed_aud": 12.29,
       "next_best_store": "ebay",
       "next_best_landed_aud": 13.5,
-      "saving_vs_next_best_aud": 1.17,
-      "saving_vs_next_best_pct": 8.67,
-      "saving_vs_median_aud": 1.17,
-      "saving_vs_median_pct": 8.67,
-      "saving_vs_highest_aud": 11.67,
-      "saving_vs_highest_pct": 48.62,
+      "saving_vs_next_best_aud": 1.21,
+      "saving_vs_next_best_pct": 8.96,
+      "saving_vs_median_aud": 1.21,
+      "saving_vs_median_pct": 8.96,
+      "saving_vs_highest_aud": 11.71,
+      "saving_vs_highest_pct": 48.79,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "8201248375084",
           "url": "https://thehobby.com.au/products/card-13880",
           "title": "Andrew Gaff 2023 Select Footy Stars BPG81 Brownlow Predictor Gold 15/260",
-          "landed_aud": 12.33,
-          "asking_price": 12.33,
+          "landed_aud": 12.29,
+          "asking_price": 12.29,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -382431,31 +382171,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 6.16,
-      "median_active_ask_aud": 10.08,
+      "lowest_active_ask_aud": 6.15,
+      "median_active_ask_aud": 10.07,
       "highest_active_ask_aud": 14.0,
-      "spread_aud": 7.84,
-      "spread_pct": 127.27,
+      "spread_aud": 7.85,
+      "spread_pct": 127.64,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9559495180588",
       "cheapest_url": "https://thehobby.com.au/products/skucard19656",
-      "cheapest_landed_aud": 6.16,
+      "cheapest_landed_aud": 6.15,
       "next_best_store": "thehobby",
-      "next_best_landed_aud": 6.16,
+      "next_best_landed_aud": 6.15,
       "saving_vs_next_best_aud": 0.0,
       "saving_vs_next_best_pct": 0.0,
       "saving_vs_median_aud": 3.92,
-      "saving_vs_median_pct": 38.89,
-      "saving_vs_highest_aud": 7.84,
-      "saving_vs_highest_pct": 56.0,
+      "saving_vs_median_pct": 38.91,
+      "saving_vs_highest_aud": 7.85,
+      "saving_vs_highest_pct": 56.07,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9559495180588",
           "url": "https://thehobby.com.au/products/skucard19656",
           "title": "Miguel Bleis 2024 Panini Donruss 195 Red RC 220/275",
-          "landed_aud": 6.16,
-          "asking_price": 6.16,
+          "landed_aud": 6.15,
+          "asking_price": 6.15,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -382473,8 +382213,8 @@
           "external_id": "9559495115052",
           "url": "https://thehobby.com.au/products/skucard19655",
           "title": "Miguel Bleis 2024 Panini Donruss 195 Red RC 261/275",
-          "landed_aud": 6.16,
-          "asking_price": 6.16,
+          "landed_aud": 6.15,
+          "asking_price": 6.15,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -458910,31 +458650,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 122.7,
-      "median_active_ask_aud": 165.84,
+      "lowest_active_ask_aud": 122.32,
+      "median_active_ask_aud": 165.66,
       "highest_active_ask_aud": 208.99,
-      "spread_aud": 86.29,
-      "spread_pct": 70.33,
+      "spread_aud": 86.67,
+      "spread_pct": 70.86,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9944924881196",
       "cheapest_url": "https://thehobby.com.au/products/skucard23660",
-      "cheapest_landed_aud": 122.7,
+      "cheapest_landed_aud": 122.32,
       "next_best_store": "ebay",
       "next_best_landed_aud": 208.99,
-      "saving_vs_next_best_aud": 86.29,
-      "saving_vs_next_best_pct": 41.29,
-      "saving_vs_median_aud": 43.14,
-      "saving_vs_median_pct": 26.01,
-      "saving_vs_highest_aud": 86.29,
-      "saving_vs_highest_pct": 41.29,
+      "saving_vs_next_best_aud": 86.67,
+      "saving_vs_next_best_pct": 41.47,
+      "saving_vs_median_aud": 43.34,
+      "saving_vs_median_pct": 26.16,
+      "saving_vs_highest_aud": 86.67,
+      "saving_vs_highest_pct": 41.47,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9944924881196",
           "url": "https://thehobby.com.au/products/skucard23660",
           "title": "Greater Western Sydney 2025 Select Footy Stars Coleman Predictor Sig Gold /220",
-          "landed_aud": 122.7,
-          "asking_price": 122.7,
+          "landed_aud": 122.32,
+          "asking_price": 122.32,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -458950,7 +458690,7 @@
         {
           "source": "ebay",
           "external_id": "v1|376217801040|0",
-          "url": "https://www.ebay.com.au/itm/376217801040?_skw=2025+Greater+Western+Select+Gold+%2F220&hash=item5798541150:g:SoAAAeSwqn9qkfml",
+          "url": "https://www.ebay.com.au/itm/376217801040?_skw=2025+Greater+Western+Select+Gold+%2F220&hash=item5798541150:g:MAQAAeSwGdJrCyo6",
           "title": "Greater Western Sydney 2025 Select Footy Stars Coleman Predictor Sig Gold /220",
           "landed_aud": 208.99,
           "asking_price": 199.0,
@@ -458993,31 +458733,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 107.9,
-      "median_active_ask_aud": 146.44,
+      "lowest_active_ask_aud": 107.56,
+      "median_active_ask_aud": 146.28,
       "highest_active_ask_aud": 184.99,
-      "spread_aud": 77.09,
-      "spread_pct": 71.45,
+      "spread_aud": 77.43,
+      "spread_pct": 71.99,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "10104555077932",
       "cheapest_url": "https://thehobby.com.au/products/skucard27466",
-      "cheapest_landed_aud": 107.9,
+      "cheapest_landed_aud": 107.56,
       "next_best_store": "ebay",
       "next_best_landed_aud": 184.99,
-      "saving_vs_next_best_aud": 77.09,
-      "saving_vs_next_best_pct": 41.67,
-      "saving_vs_median_aud": 38.54,
-      "saving_vs_median_pct": 26.32,
-      "saving_vs_highest_aud": 77.09,
-      "saving_vs_highest_pct": 41.67,
+      "saving_vs_next_best_aud": 77.43,
+      "saving_vs_next_best_pct": 41.86,
+      "saving_vs_median_aud": 38.72,
+      "saving_vs_median_pct": 26.47,
+      "saving_vs_highest_aud": 77.43,
+      "saving_vs_highest_pct": 41.86,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "10104555077932",
           "url": "https://thehobby.com.au/products/skucard27466",
           "title": "Guy McKenna 2025 Select Brilliance B-GM Silver 03/50",
-          "landed_aud": 107.9,
-          "asking_price": 107.9,
+          "landed_aud": 107.56,
+          "asking_price": 107.56,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -459033,7 +458773,7 @@
         {
           "source": "ebay",
           "external_id": "v1|376605216698|0",
-          "url": "https://www.ebay.com.au/itm/376605216698?_skw=2025+Guy+McKenna+Select+Silver+%2F50&hash=item57af6b8fba:g:tuIAAeSwQUJqkfmZ",
+          "url": "https://www.ebay.com.au/itm/376605216698?_skw=2025+Guy+McKenna+Select+Silver+%2F50&hash=item57af6b8fba:g:uYUAAeSw0SprC6eZ",
           "title": "Guy McKenna 2025 Select Brilliance B-GM Silver 03/50",
           "landed_aud": 184.99,
           "asking_price": 175.0,
@@ -459076,31 +458816,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 61.04,
-      "median_active_ask_aud": 85.02,
+      "lowest_active_ask_aud": 60.85,
+      "median_active_ask_aud": 84.92,
       "highest_active_ask_aud": 108.99,
-      "spread_aud": 47.95,
-      "spread_pct": 78.56,
+      "spread_aud": 48.14,
+      "spread_pct": 79.11,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9696993607980",
       "cheapest_url": "https://thehobby.com.au/products/skucard20728",
-      "cheapest_landed_aud": 61.04,
+      "cheapest_landed_aud": 60.85,
       "next_best_store": "ebay",
       "next_best_landed_aud": 108.99,
-      "saving_vs_next_best_aud": 47.95,
-      "saving_vs_next_best_pct": 43.99,
-      "saving_vs_median_aud": 23.98,
-      "saving_vs_median_pct": 28.21,
-      "saving_vs_highest_aud": 47.95,
-      "saving_vs_highest_pct": 43.99,
+      "saving_vs_next_best_aud": 48.14,
+      "saving_vs_next_best_pct": 44.17,
+      "saving_vs_median_aud": 24.07,
+      "saving_vs_median_pct": 28.34,
+      "saving_vs_highest_aud": 48.14,
+      "saving_vs_highest_pct": 44.17,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9696993607980",
           "url": "https://thehobby.com.au/products/skucard20728",
           "title": "George Wardlaw 2024 Select Supremacy 107 Blue Portraits 46/65",
-          "landed_aud": 61.04,
-          "asking_price": 61.04,
+          "landed_aud": 60.85,
+          "asking_price": 60.85,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -459159,31 +458899,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 46.24,
-      "median_active_ask_aud": 65.61,
+      "lowest_active_ask_aud": 46.1,
+      "median_active_ask_aud": 65.55,
       "highest_active_ask_aud": 84.99,
-      "spread_aud": 38.75,
-      "spread_pct": 83.8,
+      "spread_aud": 38.89,
+      "spread_pct": 84.36,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9675228643628",
       "cheapest_url": "https://thehobby.com.au/products/skucard20327",
-      "cheapest_landed_aud": 46.24,
+      "cheapest_landed_aud": 46.1,
       "next_best_store": "ebay",
       "next_best_landed_aud": 84.99,
-      "saving_vs_next_best_aud": 38.75,
-      "saving_vs_next_best_pct": 45.59,
-      "saving_vs_median_aud": 19.37,
-      "saving_vs_median_pct": 29.52,
-      "saving_vs_highest_aud": 38.75,
-      "saving_vs_highest_pct": 45.59,
+      "saving_vs_next_best_aud": 38.89,
+      "saving_vs_next_best_pct": 45.76,
+      "saving_vs_median_aud": 19.45,
+      "saving_vs_median_pct": 29.67,
+      "saving_vs_highest_aud": 38.89,
+      "saving_vs_highest_pct": 45.76,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9675228643628",
           "url": "https://thehobby.com.au/products/skucard20327",
           "title": "Errol Gulden 2024 Select Supremacy 138 Gold 64/95",
-          "landed_aud": 46.24,
-          "asking_price": 46.24,
+          "landed_aud": 46.1,
+          "asking_price": 46.1,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -459242,31 +458982,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 18.49,
-      "median_active_ask_aud": 29.24,
+      "lowest_active_ask_aud": 18.44,
+      "median_active_ask_aud": 29.22,
       "highest_active_ask_aud": 39.99,
-      "spread_aud": 21.5,
-      "spread_pct": 116.28,
+      "spread_aud": 21.55,
+      "spread_pct": 116.87,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9080379474220",
       "cheapest_url": "https://thehobby.com.au/products/skucard17161",
-      "cheapest_landed_aud": 18.49,
+      "cheapest_landed_aud": 18.44,
       "next_best_store": "ebay",
       "next_best_landed_aud": 39.99,
-      "saving_vs_next_best_aud": 21.5,
-      "saving_vs_next_best_pct": 53.76,
-      "saving_vs_median_aud": 10.75,
-      "saving_vs_median_pct": 36.76,
-      "saving_vs_highest_aud": 21.5,
-      "saving_vs_highest_pct": 53.76,
+      "saving_vs_next_best_aud": 21.55,
+      "saving_vs_next_best_pct": 53.89,
+      "saving_vs_median_aud": 10.78,
+      "saving_vs_median_pct": 36.9,
+      "saving_vs_highest_aud": 21.55,
+      "saving_vs_highest_pct": 53.89,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9080379474220",
           "url": "https://thehobby.com.au/products/skucard17161",
           "title": "Hugh McCluggage 2024 Select Footy Stars IGG7 Ignite Gold 93/125",
-          "landed_aud": 18.49,
-          "asking_price": 18.49,
+          "landed_aud": 18.44,
+          "asking_price": 18.44,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -459428,31 +459168,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 15.42,
-      "median_active_ask_aud": 22.21,
+      "lowest_active_ask_aud": 15.37,
+      "median_active_ask_aud": 22.18,
       "highest_active_ask_aud": 29.0,
-      "spread_aud": 13.58,
-      "spread_pct": 88.07,
+      "spread_aud": 13.63,
+      "spread_pct": 88.68,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "10079713394988",
       "cheapest_url": "https://thehobby.com.au/products/skucard26196",
-      "cheapest_landed_aud": 15.42,
+      "cheapest_landed_aud": 15.37,
       "next_best_store": "ebay",
       "next_best_landed_aud": 29.0,
-      "saving_vs_next_best_aud": 13.58,
-      "saving_vs_next_best_pct": 46.83,
-      "saving_vs_median_aud": 6.79,
-      "saving_vs_median_pct": 30.57,
-      "saving_vs_highest_aud": 13.58,
-      "saving_vs_highest_pct": 46.83,
+      "saving_vs_next_best_aud": 13.63,
+      "saving_vs_next_best_pct": 47.0,
+      "saving_vs_median_aud": 6.81,
+      "saving_vs_median_pct": 30.7,
+      "saving_vs_highest_aud": 13.63,
+      "saving_vs_highest_pct": 47.0,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "10079713394988",
           "url": "https://thehobby.com.au/products/skucard26196",
           "title": "Fremantle Dockers 2024 Select Footy Stars CPG6 Coleman Predictor Gold 164/315",
-          "landed_aud": 15.42,
-          "asking_price": 15.42,
+          "landed_aud": 15.37,
+          "asking_price": 15.37,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -459511,31 +459251,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 15.42,
-      "median_active_ask_aud": 22.21,
+      "lowest_active_ask_aud": 15.37,
+      "median_active_ask_aud": 22.18,
       "highest_active_ask_aud": 29.0,
-      "spread_aud": 13.58,
-      "spread_pct": 88.07,
+      "spread_aud": 13.63,
+      "spread_pct": 88.68,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "8820264206636",
       "cheapest_url": "https://thehobby.com.au/products/skucard15927",
-      "cheapest_landed_aud": 15.42,
+      "cheapest_landed_aud": 15.37,
       "next_best_store": "ebay",
       "next_best_landed_aud": 29.0,
-      "saving_vs_next_best_aud": 13.58,
-      "saving_vs_next_best_pct": 46.83,
-      "saving_vs_median_aud": 6.79,
-      "saving_vs_median_pct": 30.57,
-      "saving_vs_highest_aud": 13.58,
-      "saving_vs_highest_pct": 46.83,
+      "saving_vs_next_best_aud": 13.63,
+      "saving_vs_next_best_pct": 47.0,
+      "saving_vs_median_aud": 6.81,
+      "saving_vs_median_pct": 30.7,
+      "saving_vs_highest_aud": 13.63,
+      "saving_vs_highest_pct": 47.0,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "8820264206636",
           "url": "https://thehobby.com.au/products/skucard15927",
           "title": "Harris Andrews 2023 Select Footy Stars N21 Numbers Gold 176/255",
-          "landed_aud": 15.42,
-          "asking_price": 15.42,
+          "landed_aud": 15.37,
+          "asking_price": 15.37,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -476393,31 +476133,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 52.41,
-      "median_active_ask_aud": 73.7,
+      "lowest_active_ask_aud": 52.24,
+      "median_active_ask_aud": 73.61,
       "highest_active_ask_aud": 94.99,
-      "spread_aud": 42.58,
-      "spread_pct": 81.24,
+      "spread_aud": 42.75,
+      "spread_pct": 81.83,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "9648118104364",
       "cheapest_url": "https://thehobby.com.au/products/skucard20219",
-      "cheapest_landed_aud": 52.41,
+      "cheapest_landed_aud": 52.24,
       "next_best_store": "ebay",
       "next_best_landed_aud": 94.99,
-      "saving_vs_next_best_aud": 42.58,
-      "saving_vs_next_best_pct": 44.83,
-      "saving_vs_median_aud": 21.29,
-      "saving_vs_median_pct": 28.89,
-      "saving_vs_highest_aud": 42.58,
-      "saving_vs_highest_pct": 44.83,
+      "saving_vs_next_best_aud": 42.75,
+      "saving_vs_next_best_pct": 45.0,
+      "saving_vs_median_aud": 21.37,
+      "saving_vs_median_pct": 29.03,
+      "saving_vs_highest_aud": 42.75,
+      "saving_vs_highest_pct": 45.0,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "9648118104364",
           "url": "https://thehobby.com.au/products/skucard20219",
           "title": "Jack Sinclair 2024 Select Supremacy 132 Blue Low 09/65",
-          "landed_aud": 52.41,
-          "asking_price": 52.41,
+          "landed_aud": 52.24,
+          "asking_price": 52.24,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -476477,7 +476217,7 @@
         "thehobby"
       ],
       "lowest_active_ask_aud": 22.49,
-      "median_active_ask_aud": 24.66,
+      "median_active_ask_aud": 24.58,
       "highest_active_ask_aud": 49.99,
       "spread_aud": 27.5,
       "spread_pct": 122.28,
@@ -476486,11 +476226,11 @@
       "cheapest_url": "https://www.ebay.com.au/itm/256530349693?_skw=2024+Jack+Steele+Select+Gold+%2F125&hash=item3bba667e7d:g:VnAAAOSwGvRmWv9e",
       "cheapest_landed_aud": 22.49,
       "next_best_store": "thehobby",
-      "next_best_landed_aud": 24.66,
-      "saving_vs_next_best_aud": 2.17,
-      "saving_vs_next_best_pct": 8.8,
-      "saving_vs_median_aud": 2.17,
-      "saving_vs_median_pct": 8.8,
+      "next_best_landed_aud": 24.58,
+      "saving_vs_next_best_aud": 2.09,
+      "saving_vs_next_best_pct": 8.5,
+      "saving_vs_median_aud": 2.09,
+      "saving_vs_median_pct": 8.5,
       "saving_vs_highest_aud": 27.5,
       "saving_vs_highest_pct": 55.01,
       "listings": [
@@ -476518,8 +476258,8 @@
           "external_id": "9080379834668",
           "url": "https://thehobby.com.au/products/skucard17162",
           "title": "Jack Steele 2024 Select Footy Stars IGG60 Ignite Gold 119/125",
-          "landed_aud": 24.66,
-          "asking_price": 24.66,
+          "landed_aud": 24.58,
+          "asking_price": 24.58,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -492348,31 +492088,31 @@
         "ebay",
         "thehobby"
       ],
-      "lowest_active_ask_aud": 18.49,
+      "lowest_active_ask_aud": 18.44,
       "median_active_ask_aud": 31.5,
       "highest_active_ask_aud": 39.99,
-      "spread_aud": 21.5,
-      "spread_pct": 116.28,
+      "spread_aud": 21.55,
+      "spread_pct": 116.87,
       "cheapest_store": "thehobby",
       "cheapest_external_id": "10104555012396",
       "cheapest_url": "https://thehobby.com.au/products/skucard27464",
-      "cheapest_landed_aud": 18.49,
+      "cheapest_landed_aud": 18.44,
       "next_best_store": "ebay",
       "next_best_landed_aud": 31.5,
-      "saving_vs_next_best_aud": 13.01,
-      "saving_vs_next_best_pct": 41.3,
-      "saving_vs_median_aud": 13.01,
-      "saving_vs_median_pct": 41.3,
-      "saving_vs_highest_aud": 21.5,
-      "saving_vs_highest_pct": 53.76,
+      "saving_vs_next_best_aud": 13.06,
+      "saving_vs_next_best_pct": 41.46,
+      "saving_vs_median_aud": 13.06,
+      "saving_vs_median_pct": 41.46,
+      "saving_vs_highest_aud": 21.55,
+      "saving_vs_highest_pct": 53.89,
       "listings": [
         {
           "source": "thehobby",
           "external_id": "10104555012396",
           "url": "https://thehobby.com.au/products/skucard27464",
           "title": "Jake Rogers 2024 Select Supremacy Rookies RPB14 Platinum Blue RC 58/75",
-          "landed_aud": 18.49,
-          "asking_price": 18.49,
+          "landed_aud": 18.44,
+          "asking_price": 18.44,
           "shipping": 0.0,
           "currency": "AUD",
           "card_number": null,
@@ -493310,13 +493050,13 @@
       "year": "2025-26",
       "product": "Topps Finest",
       "store_count": 2,
-      "listing_count": 5,
+      "listing_count": 6,
       "stores": [
         "cherry",
         "ebay"
       ],
       "lowest_active_ask_aud": 40.0,
-      "median_active_ask_aud": 46.9,
+      "median_active_ask_aud": 45.2,
       "highest_active_ask_aud": 299.99,
       "spread_aud": 259.99,
       "spread_pct": 649.98,
@@ -493325,11 +493065,11 @@
       "cheapest_url": "https://www.ebay.com.au/itm/227602261582?_skw=2025-26+Cooper+Flagg+Topps+Finest+1&hash=item34fe26e64e:g:BKkAAeSwQAJq7p3o",
       "cheapest_landed_aud": 40.0,
       "next_best_store": "ebay",
-      "next_best_landed_aud": 43.5,
-      "saving_vs_next_best_aud": 3.5,
-      "saving_vs_next_best_pct": 8.05,
-      "saving_vs_median_aud": 6.9,
-      "saving_vs_median_pct": 14.71,
+      "next_best_landed_aud": 43.0,
+      "saving_vs_next_best_aud": 3.0,
+      "saving_vs_next_best_pct": 6.98,
+      "saving_vs_median_aud": 5.2,
+      "saving_vs_median_pct": 11.5,
       "saving_vs_highest_aud": 259.99,
       "saving_vs_highest_pct": 86.67,
       "listings": [
@@ -493341,6 +493081,25 @@
           "landed_aud": 40.0,
           "asking_price": 40.0,
           "shipping": 0.0,
+          "currency": "AUD",
+          "card_number": "1",
+          "parallel": null,
+          "serial_total": null,
+          "grader": null,
+          "grade": null,
+          "rookie": true,
+          "autograph": false,
+          "memorabilia": false,
+          "title_guard": ""
+        },
+        {
+          "source": "ebay",
+          "external_id": "v1|366845241835|0",
+          "url": "https://www.ebay.com.au/itm/366845241835?_skw=2025-26+Cooper+Flagg+Topps+Finest+1&hash=item5569ae29eb:g:vkkAAeSwh7RrCu9x",
+          "title": "2025-26 Topps Finest Cooper Flagg #1 Common Rookie RC Mavericks &11191",
+          "landed_aud": 43.0,
+          "asking_price": 29.78,
+          "shipping": 13.22,
           "currency": "AUD",
           "card_number": "1",
           "parallel": null,
@@ -544151,9 +543910,9 @@
         },
         {
           "source": "ebay",
-          "external_id": "v1|287750013172|0",
-          "url": "https://www.ebay.com.au/itm/287750013172?_skw=2025+Resurgence+Gold+Topps+Gold+Power+%2F50&hash=item42ff3cc0f4:g:57kAAeSwj~RrAy6C",
-          "title": "2025 Topps Resurgence - Gold Power Surge Refractor Riley Leonard 138 /50",
+          "external_id": "v1|287750012945|0",
+          "url": "https://www.ebay.com.au/itm/287750012945?_skw=2025+Resurgence+Gold+Topps+Gold+Power+%2F50&hash=item42ff3cc011:g:puEAAeSwgA5rAy59",
+          "title": "2025 Topps Resurgence - Gold Power Surge Refractor Jonathan Taylor 41 /50",
           "landed_aud": 45.0,
           "asking_price": 40.0,
           "shipping": 5.0,
@@ -544170,9 +543929,9 @@
         },
         {
           "source": "ebay",
-          "external_id": "v1|287750012945|0",
-          "url": "https://www.ebay.com.au/itm/287750012945?_skw=2025+Resurgence+Gold+Topps+Gold+Power+%2F50&hash=item42ff3cc011:g:puEAAeSwgA5rAy59",
-          "title": "2025 Topps Resurgence - Gold Power Surge Refractor Jonathan Taylor 41 /50",
+          "external_id": "v1|287750013172|0",
+          "url": "https://www.ebay.com.au/itm/287750013172?_skw=2025+Resurgence+Gold+Topps+Gold+Power+%2F50&hash=item42ff3cc0f4:g:57kAAeSwj~RrAy6C",
+          "title": "2025 Topps Resurgence - Gold Power Surge Refractor Riley Leonard 138 /50",
           "landed_aud": 45.0,
           "asking_price": 40.0,
           "shipping": 5.0,
